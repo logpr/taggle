@@ -1,3 +1,5 @@
+<a href="https://weond.com"><img align="right" src="https://weond.com/brand/badge/runs-on-weond-dark.svg" alt="Runs on Weond"></a>
+
 # Taggle
 
 Inspired by the [Lanyard](https://github.com/Phineas/lanyard) project.
